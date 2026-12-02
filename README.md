@@ -23,32 +23,6 @@
 11. [License](#license)
 
 
-## Project Overview
-
-## Key Features
-
-## Tech Stack
-
-## Project Structure
-
-## Installation & Setup
-
-## Database Setup
-
-## API Endpoints Reference
-
-## Test Credentials
-
-## Contributing Guidelines
-
-## License
-
-## Additional Notes
-
-## Screenshots
-
-*(Add screenshots of key pages here)*
-
 | Page | Description |
 |------|-------------|
 | Homepage | Hero section with how-it-works steps |
