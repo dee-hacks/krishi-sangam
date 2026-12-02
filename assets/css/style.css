@@ -1,0 +1,51 @@
+﻿/* Krishi Sangam - Custom CSS */
+:root {
+    --primary-farm: #2d5a27;
+    --primary-light: #3d7a38;
+    --secondary: #8b5a2b;
+    --success-crop: #27a74d;
+    --info-market: #17a2b8;
+    --warning-status: #ffc107;
+    --danger-reject: #dc3545;
+    --light-bg: #f0f4f0;
+    --dark-text: #212529;
+    --white: #ffffff;
+}
+/* Custom Navbar */
+.navbar-dark .navbar-brand { color: white; font-weight: 600; }
+.navbar-dark .navbar-nav .nav-link { color: rgba(255, 255, 255, 0.7); font-weight: 500; }
+.navbar-dark .navbar-nav .nav-link:hover { color: var(--primary-farm); background: transparent; }
+/* Cards */
+.card { border: none; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 20px; }
+.card-header { background: white; border-bottom: 1px solid #dee2e6; font-weight: 500; font-size: 0.9rem; }
+.card-title { margin: 0; color: var(--dark-text); }
+/* Badges */
+.badge-custom-primary { background-color: var(--primary-farm); color: white; }
+.badge-custom-success { background-color: var(--success-crop); color: white; }
+.badge-custom-warning { background-color: var(--warning-status); color: var(--dark-text); }
+.badge-custom-danger { background-color: var(--danger-reject); color: white; }
+/* Status Badges */
+.status-pending { background: #ffc107; color: #000; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; }
+.status-verified { background: #27a74d; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; }
+.status-rejected { background: #dc3545; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; }
+.survey-approved { background: #27a74d; color: white; padding: 3px 8px; border-radius: 4px; font-size: 0.75rem; }
+.marketplace-card { border: none; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.2s; }
+.marketplace-card:hover { transform: translateY(-2px); box-shadow: 0 6px 12px rgba(0,0,0,0.1); }
+/* Forms */
+.form-label { font-weight: 500; font-size: 0.875rem; color: var(--dark-text); }
+.form-control { border-radius: 5px; border: 1px solid #ced4da; padding: 8px 12px; font-size: 0.875rem; }
+.form-control:focus { border-color: var(--primary-farm); box-shadow: 0 0 0 0.2rem rgba(45,90,39,0.25); }
+.btn { border-radius: 5px; font-weight: 500; padding: 8px 16px; }
+.btn-primary { background-color: var(--primary-farm); border-color: var(--primary-farm); }
+.btn-primary:hover { background-color: var(--primary-light); border-color: var(--primary-light); }
+.btn-success { background-color: var(--success-crop); border-color: var(--success-crop); }
+.btn-danger { background-color: var(--danger-reject); border-color: var(--danger-reject); }
+.btn-warning { background-color: var(--warning-status); border-color: var(--warning-status); }
+.btn-outline-primary { border-color: var(--primary-farm); color: var(--primary-farm); }
+.btn-outline-primary:hover { background-color: var(--primary-farm); color: white; }
+/* Tables */
+.table thead th { background-color: var(--light-bg); border: none; font-weight: 500; }
+.table tbody tr { border-bottom: 1px solid #dee2e6; }
+.table tbody tr:hover { background-color: #f8f9fa; }
+/* Alerts */
+.alert { border: none; border-radius: 8px; padding: 12px 16px; }
